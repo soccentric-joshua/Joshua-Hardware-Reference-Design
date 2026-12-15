@@ -1,0 +1,22 @@
+Joshua rev-A enclosure - 11-point fit check
+model: /work/build/enclosure/Joshua-Enclosure.FCStd
+params: /work/enclosure/params.csv
+PCB STEP: /work/build/3d/Joshua.step
+PCB SHA256: 808152bd2f26e75b673b25ee312c1f56e5de0fd2d79cef4410014c768980086f
+RING STEP: /work/build/3d/Joshua-IR.step
+RING SHA256: n/a (ring STEP not built)
+envelope: 78.0 x 143.6 x 83.0 mm
+
+CHECK 1: PASS assembly interference / PCB to wall >= 1.0 mm (gaps X 2.00/1.00, Y 1.00, Z 44.00/24.47)
+CHECK 2: PASS MAIN on 4 bosses (contact <= 0.05 mm), ring flat, lens on axis (boss z 45.60, PCB bottom 44.00, top 45.60)
+CHECK 3: PASS rear openings/flange-nut webs >= 1.2 mm, envelope tops clear (min web 1.50 mm)
+CHECK 4: PASS service window passes every plug with >= 1.0 mm; LEDs inside (worst margin 4.75 mm)
+CHECK 5: PASS optics: FOV clear, lens/seal/print ring geometry, AR callout (beam r 8.43 mm, seal 14.0/18.0, print 14.0/24.0)
+CHECK 6: PASS pedestal and ring gap pad compression 20-40 % (30%, 30%, 30%, 30%, ring 20%)
+CHECK 7: PASS split gasket compression 15-25 %, fill 55-75 %, T-points covered (compression 20%, fill 65%)
+CHECK 8: PASS assembly sequence; tamper switch closed assembled, open at +2 mm (rib top 38.00 mm)
+CHECK 8b: PASS vibration first MAIN mode with 4 bosses >= 150 Hz (plate estimate 1404 Hz)
+CHECK 9: PASS split screw loop pitch <= 45 mm (44.3 mm)
+CHECK 10: PASS fit checks use the real KiCad-exported MAIN STEP (no placeholder) (Joshua.step)
+
+RESULT: 11/11 checks passed

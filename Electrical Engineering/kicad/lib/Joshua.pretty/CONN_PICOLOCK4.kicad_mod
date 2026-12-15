@@ -1,0 +1,112 @@
+(footprint "CONN_PICOLOCK4"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "95160f17-1714-4d69-8e5d-b71cbe9d1ab2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "CONN_PICOLOCK4"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "3bbc61bb-f462-4eef-9676-172aa86f7407")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c44299a7-5814-48fd-af9f-b4ecbee3d770")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "70492bb1-146f-4618-888c-133eace82dfe")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -4.15 -2.65)
+		(end 4.15 2.65)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c21c5791-1fd1-4c8b-99e8-ddd804fb1f4c")
+	)
+	(fp_rect
+		(start -4 -2.5)
+		(end 4 2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "900418d5-0c0c-484b-861e-d572b5f0cd2b")
+	)
+	(pad "1" smd rect
+		(at -3 0)
+		(size 0.5 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "95d876fc-b60a-4220-9693-1819112b023b")
+	)
+	(pad "2" smd rect
+		(at -1 0)
+		(size 0.5 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "ebd33765-e9d6-42dd-844d-26aa25127dcb")
+	)
+	(pad "3" smd rect
+		(at 1 0)
+		(size 0.5 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "9cce8a07-9ce9-4430-b3a2-03b780039d7f")
+	)
+	(pad "4" smd rect
+		(at 3 0)
+		(size 0.5 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "3101e493-7ab0-4417-9278-875335f610f0")
+	)
+	(embedded_fonts no)
+	(model "/work/build/kicad/lib/Joshua.3dshapes/CONN_PICOLOCK4.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

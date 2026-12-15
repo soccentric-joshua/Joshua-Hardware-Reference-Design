@@ -1,0 +1,126 @@
+(footprint "CONN_USBC_2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "8ec1e9b1-a48e-4a9a-ac96-f7399e635f47")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "CONN_USBC_2"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "baa5a393-ebea-458d-82a8-4442944fbd5b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ce1b9256-b548-4324-8efa-ee228ee7923a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f76ca8cd-350b-4ab7-86d7-1b79430845ef")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -4.65 -3.85)
+		(end 4.65 3.85)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "7edc744c-a3b8-48d2-8617-957b575ad832")
+	)
+	(fp_rect
+		(start -4.5 -3.7)
+		(end 4.5 3.7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7ad074b5-2109-4161-9a7d-76e5265f05bd")
+	)
+	(pad "1" smd rect
+		(at -3.5 0)
+		(size 0.5 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "ca3498a9-66a1-4faa-87a7-de5c1e28ea57")
+	)
+	(pad "2" smd rect
+		(at -2.099999 0)
+		(size 0.5 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "0e20ca0e-2583-4a72-936f-5fcd1e6cd523")
+	)
+	(pad "3" smd rect
+		(at -0.7 0)
+		(size 0.5 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "e2ffae38-e612-4d83-bf7f-5ea019a5af44")
+	)
+	(pad "4" smd rect
+		(at 0.7 0)
+		(size 0.5 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "a6ca4d63-0b0e-4e96-8c49-53ddc14c7252")
+	)
+	(pad "5" smd rect
+		(at 2.099999 0)
+		(size 0.5 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "ffc7281a-880d-4985-9ca8-a36c28a84ff6")
+	)
+	(pad "6" smd rect
+		(at 3.5 0)
+		(size 0.5 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "d45fac12-5296-4bb9-b86a-160df2d155ee")
+	)
+	(embedded_fonts no)
+	(model "/work/build/kicad/lib/Joshua.3dshapes/CONN_USBC_2.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

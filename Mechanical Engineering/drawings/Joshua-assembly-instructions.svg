@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<text x="10" y="20" font-family="Arial" font-size="4">JOSHUA rev-A ASSEMBLY INSTRUCTIONS</text>
+<text x="10" y="27" font-family="Arial" font-size="4">1. Place UpperShell upside down on soft bench.</text>
+<text x="10" y="34" font-family="Arial" font-size="4">2. Fit 4x M3x8 A4 board screws through H1-H4 into bosses; torque 0.8 N*m.</text>
+<text x="10" y="41" font-family="Arial" font-size="4">3. Fit LensBracket + 22-pin sensor module + lens on optical axis.</text>
+<text x="10" y="48" font-family="Arial" font-size="4">4. Place M2 ring screws through Joshua-IR ring + 0.5 mm gap pad onto bulkhead.</text>
+<text x="10" y="55" font-family="Arial" font-size="4">5. Route ring cables through bulkhead slots; connect J_RINGP/J_RINGS.</text>
+<text x="10" y="62" font-family="Arial" font-size="4">6. Fit FrontCap with face O-ring; 4x M3x8 A4 screws, torque 0.8 N*m.</text>
+<text x="10" y="69" font-family="Arial" font-size="4">7. Fit RearPlate with gasket; 4x M3x8 A4 screws; connectors per YAML labels.</text>
+<text x="10" y="76" font-family="Arial" font-size="4">8. Fit LowerShell onto split land with silicone cord; 10x M3x10 A4 Torx-Pin, 0.8 N*m.</text>
+<text x="10" y="83" font-family="Arial" font-size="4">9. Leak test IP66 on 3 first articles (IEC 60529 14.2.6); IK08 on cap.</text>
+<text x="10" y="90" font-family="Arial" font-size="4">Torques: M3 0.8 N*m, M2.5 0.5 N*m, M2 0.25 N*m. Contact <<CONTACT>>.</text>
+</svg>

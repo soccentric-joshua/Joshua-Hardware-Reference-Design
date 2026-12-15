@@ -1,0 +1,13 @@
+net_class,reference_layer,target_impedance_ohm,tolerance_percent,max_length_mm,max_intra_pair_skew_mm,max_via_count,notes
+LPDDR4_40,L3/L5,40 single / 80 diff,10,120,0.10,2,TI byte-lane matching; no cross-byte swaps
+LPDDR4_CA,L3/L5,per TI guide,10,120,0.10,2,point-to-point CA/CK
+CSI_100,In2/In4,100 diff,10,100,0.10,2,SoC->U_MUX->J_CAM/U_DES
+FPD_50,F.Cu,50 coax launch,10,150,0.15,2,per DS90UB954 EVM
+RGMII_50,F.Cu/In2,50 single,10,100,0.50,2,MAC TX delay; PHY RX delay on
+USB2_90,F.Cu/In2,90 diff,10,150,0.25,4,service/LTE/hub
+HDMI_100,In2/In4,100 diff,10,75,0.13,2,TMDS
+SDIO_50,F.Cu/In4,50 single,10,100,0.30,2,eMMC/OSPI/SD/SDIO
+MDI_100,F.Cu/B.Cu,100 diff,10,75,0.15,2,eth0/eth1 magnetics
+RF_50,F.Cu,50 CPWG,10,60,0.20,0,CC3301 U.FL antenna keep-out
+POE_PRI,L1/L2,na,na,na,na,na,>=0.5 mm traces and 2.5/2.0 mm barrier
+ISO_FIELD,In2/In4,na,na,na,na,na,functional 2.0/1.5 mm barrier

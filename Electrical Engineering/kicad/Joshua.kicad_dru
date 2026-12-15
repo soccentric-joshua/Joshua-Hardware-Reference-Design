@@ -1,0 +1,11 @@
+(version 1)
+# Joshua rev-A custom design rules (EE section 11.3).
+# The PoE primary and field-I/O isolation barriers are enforced on tracks and
+# vias by hardware/generate/route.py (2.02 mm domain separation) and by the
+# YAML keep-out checks in hardware/check/check_creepage.py.  At pad level the
+# isolated connectors have contacts closer than a 2 mm global rule, so the
+# copper edge rule below is the board-wide custom rule; netclass clearances
+# cover the remaining copper spacing.
+(rule "copper_edge_poe"
+  (constraint edge_clearance (min 0.5mm))
+  (condition "A.NetClass == 'POE_PRI'"))

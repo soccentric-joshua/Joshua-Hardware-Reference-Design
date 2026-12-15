@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<text x="10" y="20" font-family="Arial" font-size="4">PART: rear-plate (RearPlate)</text>
+<text x="10" y="27" font-family="Arial" font-size="4">MATERIAL/PROCESS: 6061-T6 CNC, powder RAL 9003</text>
+<text x="10" y="34" font-family="Arial" font-size="4">JOSHUA rev-A ENCLOSURE DRAWING</text>
+<text x="10" y="41" font-family="Arial" font-size="4">Overall 78.0 x 143.6 x 83.0 mm (X x Y x Z incl. fins)</text>
+<text x="10" y="48" font-family="Arial" font-size="4">Wall 2.5 mm; split Z 30.0; PCB bottom Z 44.0; PCB 70 x 100 x 1.6</text>
+<text x="10" y="55" font-family="Arial" font-size="4">Optical axis (X, Z) = (35.0, 35.0); lens hole D18.0</text>
+<text x="10" y="62" font-family="Arial" font-size="4">Service window Y 33.0..94.0, Z 37.6..53.6</text>
+<text x="10" y="69" font-family="Arial" font-size="4">General tolerance ISO 2768-mK; edge break 0.2-0.4 mm; deburr all edges</text>
+<text x="10" y="76" font-family="Arial" font-size="4">IP66: continuous silicone cord D1.5 in 1.8 x 1.2 groove; RTV at cord T-points</text>
+<text x="10" y="83" font-family="Arial" font-size="4">RoHS/REACH; certificate of conformance required; contact <<CONTACT>></text>
+<text x="10" y="90" font-family="Arial" font-size="4">PART VOLUME: see model RearPlate</text>
+<text x="10" y="97" font-family="Arial" font-size="4">ALL DIMENSIONS IN mm. 1:1 scale. First-article CMM report required.</text>
+</svg>

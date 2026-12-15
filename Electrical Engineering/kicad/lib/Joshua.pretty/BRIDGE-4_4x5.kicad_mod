@@ -1,0 +1,112 @@
+(footprint "BRIDGE-4_4x5"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "53b5347d-1e4f-4e24-b075-72eed22e3392")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "BRIDGE-4_4x5"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "1344792b-2468-44b0-8af7-6e58d335fd73")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fe87a96a-a446-4ed9-8497-1053d1850d28")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cf8cda6f-be22-4b48-b4f4-2be7f1943a88")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.35 -2.85)
+		(end 2.35 2.85)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "8eb6fadb-b3fe-4aa1-a2ee-6b119b4bc1f7")
+	)
+	(fp_rect
+		(start -2 -2.5)
+		(end 2 2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "4e46caaa-b989-457e-b122-5fa2c7de8c75")
+	)
+	(pad "1" smd rect
+		(at -1.85 -1)
+		(size 0.5 0.32)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "45321e1e-363e-4d4d-b049-5f46199caad4")
+	)
+	(pad "2" smd rect
+		(at -1.85 1)
+		(size 0.5 0.32)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "59e179ec-8add-43bc-86cf-00553b5e6bce")
+	)
+	(pad "3" smd rect
+		(at 1.85 -1)
+		(size 0.5 0.32)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "6f80e091-0080-4331-a670-6701a0474596")
+	)
+	(pad "4" smd rect
+		(at 1.85 1)
+		(size 0.5 0.32)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "2467a8e6-95c6-4eeb-a44a-2365cb4093f4")
+	)
+	(embedded_fonts no)
+	(model "/work/build/kicad/lib/Joshua.3dshapes/BRIDGE-4_4x5.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

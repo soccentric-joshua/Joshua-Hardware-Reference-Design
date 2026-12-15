@@ -1,0 +1,119 @@
+(footprint "SC70-5"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "94853f57-3a0b-4537-8ddf-09f400a4831b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "SC70-5"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "66ec13ea-581a-4bed-b177-4ab78ae45411")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3111193f-d699-4dde-8fe3-0916857ae68a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "72f33f13-13ba-42ff-b4d1-2cebd63cf015")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.4 -1)
+		(end 1.4 1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "61fc9fce-00de-431c-8522-f0ca65d18596")
+	)
+	(fp_rect
+		(start -1.05 -0.65)
+		(end 1.05 0.65)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "d70c204d-c58f-495e-b495-e31868d27c1f")
+	)
+	(pad "1" smd rect
+		(at -0.45 -0.5)
+		(size 0.2475 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "a6089127-c505-44d8-9556-92ddbabb1bcb")
+	)
+	(pad "2" smd rect
+		(at 0 -0.5)
+		(size 0.2475 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "5d1d8414-de43-4928-b4ea-22292c3f6612")
+	)
+	(pad "3" smd rect
+		(at 0.45 -0.5)
+		(size 0.2475 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "f411086d-db97-4f4d-9bc9-a258a4ce2b2c")
+	)
+	(pad "4" smd rect
+		(at -0.325 0.5)
+		(size 0.32 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "c09460cb-d78e-4b23-9896-1fed39096709")
+	)
+	(pad "5" smd rect
+		(at 0.325 0.5)
+		(size 0.32 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "8f53d2c2-4c18-4036-a7f1-8250250d1b4e")
+	)
+	(embedded_fonts no)
+	(model "/work/build/kicad/lib/Joshua.3dshapes/SC70-5.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

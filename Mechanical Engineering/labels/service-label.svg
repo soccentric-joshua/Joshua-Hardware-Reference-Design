@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90mm" height="40mm" viewBox="0 0 90 40">
+<text x="10" y="20" font-family="Arial" font-size="4">SERVICE: USB-C   HDMI   BOOT   REC   RST</text>
+<text x="10" y="27" font-family="Arial" font-size="4">Lower row: SD   SIM</text>
+<text x="10" y="34" font-family="Arial" font-size="4">BOOT table: see docs/boot-modes.md</text>
+</svg>

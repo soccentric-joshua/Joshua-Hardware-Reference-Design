@@ -1,0 +1,44 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 374 >>
+stream
+BT
+/F1 11 Tf
+40 800 Td
+(JOSHUA rev-A NETWORK CAMERA) Tj
+0 -16 Td
+(PoE 802.3bt Class 6 \(Class 4: reduced features\) / 10.8-28 V DC 36 W max) Tj
+0 -16 Td
+(IP66 / IK08     Ambient -30...+50 C incl. 1120 W/m2 sun) Tj
+0 -16 Td
+(IR full to +40 C, 50% at +50 C; window heater needs DC or Class 6 PSE) Tj
+0 -16 Td
+(CE UKCA FCC WEEE     Serial: ______________     <<CONTACT>>) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+736
+%%EOF

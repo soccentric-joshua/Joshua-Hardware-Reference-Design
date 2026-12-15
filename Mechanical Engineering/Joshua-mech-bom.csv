@@ -1,0 +1,33 @@
+Part,Qty,Material/Process,Finish,Source
+UpperShell,1,A380 die-cast / 6061 CNC proto,Powder RAL9003 / as noted,make
+LowerShell,1,A380 die-cast / 6061 CNC proto,Powder RAL9003 / as noted,make
+RearPlate,1,6061-T6 CNC,Powder RAL9003 / as noted,make
+FrontCap,1,PC UV-stabilised injection moulded,Powder RAL9003 / as noted,make
+LightSeal,1,Black EPDM foam,Powder RAL9003 / as noted,make
+LensBracket,1,6061-T6 CNC black anodise,Powder RAL9003 / as noted,make
+ServiceCover,1,6061-T6 CNC,Powder RAL9003 / as noted,make
+Sunshield,1,5052-H32 1.5 mm,Powder RAL9003 / as noted,make
+Sensor module 22-pin M12 with motorised ICR,1,Arducam IMX462/IMX219 M12,Arducam,purchased
+M12 lens IR-corrected,1,M12 2.8/3.6 mm IR-corrected,Lensation,purchased
+22-pin FFC 0.5 mm 60 mm,1,FH12-22S-0.5SH cable,Hirose,purchased
+Ring cables Pico-Lock 4-pin and GH 12-pin,2,Molex 5051510400 / JST SM12B-GHS-TB,Molex/JST,purchased
+Ring thermal gap pad 0.5 mm,1,Bergquist GP3000 0.5 mm,Bergquist,purchased
+Ring screws M2x5 A2,3,ISO 7045 M2x5 A2,Bossard,purchased
+FPC antennas Wi-Fi + LTE,4,Molex 146187 / 105263,Molex,purchased
+Gore vent,1,Gore PolyVent,Gore,purchased
+Gore acoustic vents,2,Gore GAW334,Gore,purchased
+ALS light tube,1,Bivar light pipe,Bivar,purchased
+Silicone cord D1.5 40 Shore A,1,0.6 m silicone cord,Stockwell,purchased
+RTV silicone,1,Dow DOWSIL 7091,Dow,purchased
+Front-cap O-ring / rear gasket / service gasket,3,Die-cut silicone/EPDM,Custom,purchased
+Thermal gap pads 1.0/1.5 mm,4,Bergquist TGP 3000,Bergquist,purchased
+Window heater film 5 V 5 W,1,Polyimide heater annulus ID52 OD70,Minco,purchased
+Brass inserts 1/4-20 and M6,3,PEM/Spirol brass insert,PEM,purchased
+Dowel pins D3x8,2,ISO 8734 3x8,Bossard,purchased
+Screws M3x10 A4 Torx-Pin,10,ISO 14581 M3x10 A4,Bossard,purchased
+Screws M2.5 A4 Torx-Pin,6,ISO 14581 M2.5x8 A4,Bossard,purchased
+Screws M3x8 A4,12,ISO 14581 M3x8 A4,Bossard,purchased
+PLUG_FPD blind plug,1,IP68 blind plug,Amphenol,purchased
+Dust caps RJ45 IP67 and M12,2,Per connector maker,Amphenol,purchased
+Tamper-evident seals,4,3M 7871,3M,purchased
+Rating label,1,3M 7871 laser label,3M,purchased

@@ -1,0 +1,14 @@
+// Joshua rev-A AM62A7 SysConfig pinmux (generated/committed reference)
+// MCU_OSC0 25 MHz; MAIN_UART0 console /dev/ttyS2; MCU_UART0 R5F console
+// MAIN_UART1 -> RS-485; BLE UART; two J_EXP UARTs (ttyS0/ttyS1)
+// MAIN_MCAN0 -> ISOW1044 can0; MCAN1 -> TCAN1044 J_EXP can1
+// WKUP_I2C0 PMIC/RTC/EEPROM/TMP1075/ADS1115; MAIN_I2C1 codec/HDMI/ring/DES; MAIN_I2C2 camera
+// MAIN_SPI0 J_EXP; MAIN_SPI1 TPM; OSPI0 8-bit DQS; MMC0 eMMC 8-bit HS200;
+// MMC1 microSD 4-bit; MMC2 CC3301 SDIO 1.8 V; CPSW3G RGMII1/2 + MDIO
+// USB0 device; USB1 host LTE; CSI_RX0 4-lane; DPI 24-bit; McASP0; EPWM0/1; ECAP0; EQEP0
+// GPIO: LED_SYS=GPIO0 line10, REC_BTN#=line12, CAN0_TERM=line14 per docs/contract-change-proposal.md
+const pinmux = {
+  device: "AM62A74AUMHAAMBR",
+  package: "FCBGA-484 AMB",
+  modules: ["MCU_OSC0","WKUP_I2C0","MAIN_UART0","MCU_UART0","MAIN_UART1","MCU_MCAN0","MCAN1","MAIN_SPI0","MAIN_SPI1","OSPI0","MMC0","MMC1","MMC2","CPSW3G","USB0","USB1","CSI_RX0","DPI","McASP0","EPWM0","EPWM1","ECAP0","EQEP0","GPIO0"]
+};

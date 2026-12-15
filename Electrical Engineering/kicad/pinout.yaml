@@ -1,0 +1,1150 @@
+product: Joshua
+revision: rev-A
+generated: '2026-12-08'
+connectors:
+  J_ETH:
+    ref: J1
+    description: Gigabit Ethernet + PoE PD input
+    mpn: RJF7PE1G
+    footprint: Joshua:CONN_RJ45_IP67
+    pins:
+    - pin: '1'
+      net: ETH_MDI0P
+      mpn: RJF7PE1G
+      footprint: Joshua:CONN_RJ45_IP67
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: ETH_MDI0N
+      mpn: RJF7PE1G
+      footprint: Joshua:CONN_RJ45_IP67
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: ETH_MDI1P
+      mpn: RJF7PE1G
+      footprint: Joshua:CONN_RJ45_IP67
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: ETH_MDI1N
+      mpn: RJF7PE1G
+      footprint: Joshua:CONN_RJ45_IP67
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: ETH_MDI2P
+      mpn: RJF7PE1G
+      footprint: Joshua:CONN_RJ45_IP67
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: ETH_MDI2N
+      mpn: RJF7PE1G
+      footprint: Joshua:CONN_RJ45_IP67
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: ETH_MDI3P
+      mpn: RJF7PE1G
+      footprint: Joshua:CONN_RJ45_IP67
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: ETH_MDI3N
+      mpn: RJF7PE1G
+      footprint: Joshua:CONN_RJ45_IP67
+      variant: ALL
+      dnp: false
+  J_PIO:
+    ref: J2
+    description: 'M12 17-pin: DC input, isolated field I/O'
+    mpn: SACC-DSIV-M12FS-17CON-L90
+    footprint: Joshua:CONN_M12_17
+    pins:
+    - pin: '1'
+      net: VIN_DC_P
+      mpn: SACC-DSIV-M12FS-17CON-L90
+      footprint: Joshua:CONN_M12_17
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: VIN_DC_P
+      mpn: SACC-DSIV-M12FS-17CON-L90
+      footprint: Joshua:CONN_M12_17
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: SACC-DSIV-M12FS-17CON-L90
+      footprint: Joshua:CONN_M12_17
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: SACC-DSIV-M12FS-17CON-L90
+      footprint: Joshua:CONN_M12_17
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: RS485_A
+      mpn: SACC-DSIV-M12FS-17CON-L90
+      footprint: Joshua:CONN_M12_17
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: RS485_B
+      mpn: SACC-DSIV-M12FS-17CON-L90
+      footprint: Joshua:CONN_M12_17
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: CANH_ISO
+      mpn: SACC-DSIV-M12FS-17CON-L90
+      footprint: Joshua:CONN_M12_17
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: CANL_ISO
+      mpn: SACC-DSIV-M12FS-17CON-L90
+      footprint: Joshua:CONN_M12_17
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: GND_ISO
+      mpn: SACC-DSIV-M12FS-17CON-L90
+      footprint: Joshua:CONN_M12_17
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: DI1
+      mpn: SACC-DSIV-M12FS-17CON-L90
+      footprint: Joshua:CONN_M12_17
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: DI2
+      mpn: SACC-DSIV-M12FS-17CON-L90
+      footprint: Joshua:CONN_M12_17
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: DI_COM
+      mpn: SACC-DSIV-M12FS-17CON-L90
+      footprint: Joshua:CONN_M12_17
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: DO1_A
+      mpn: SACC-DSIV-M12FS-17CON-L90
+      footprint: Joshua:CONN_M12_17
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: DO1_B
+      mpn: SACC-DSIV-M12FS-17CON-L90
+      footprint: Joshua:CONN_M12_17
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: DO2_A
+      mpn: SACC-DSIV-M12FS-17CON-L90
+      footprint: Joshua:CONN_M12_17
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: DO2_B
+      mpn: SACC-DSIV-M12FS-17CON-L90
+      footprint: Joshua:CONN_M12_17
+      variant: ALL
+      dnp: false
+  J_FPD:
+    ref: J8
+    description: HFM dual FPD-Link III connector
+    mpn: E6S20A-40MT5-Z
+    footprint: Joshua:CONN_HFM_DUAL
+    pins:
+    - pin: '1'
+      net: FPD0_P
+      mpn: E6S20A-40MT5-Z
+      footprint: Joshua:CONN_HFM_DUAL
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: FPD0_N
+      mpn: E6S20A-40MT5-Z
+      footprint: Joshua:CONN_HFM_DUAL
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: FPD1_P
+      mpn: E6S20A-40MT5-Z
+      footprint: Joshua:CONN_HFM_DUAL
+      variant: FULL
+      dnp: false
+    - pin: '4'
+      net: FPD1_N
+      mpn: E6S20A-40MT5-Z
+      footprint: Joshua:CONN_HFM_DUAL
+      variant: FULL
+      dnp: false
+    - pin: '5'
+      net: POC0
+      mpn: E6S20A-40MT5-Z
+      footprint: Joshua:CONN_HFM_DUAL
+      variant: FULL
+      dnp: false
+    - pin: '6'
+      net: POC1
+      mpn: E6S20A-40MT5-Z
+      footprint: Joshua:CONN_HFM_DUAL
+      variant: FULL
+      dnp: false
+    - pin: '7'
+      net: GND
+      mpn: E6S20A-40MT5-Z
+      footprint: Joshua:CONN_HFM_DUAL
+      variant: FULL
+      dnp: false
+    - pin: '8'
+      net: GND
+      mpn: E6S20A-40MT5-Z
+      footprint: Joshua:CONN_HFM_DUAL
+      variant: FULL
+      dnp: false
+  J_SVC:
+    ref: J6
+    description: service USB-C 2.0 UFP
+    mpn: USB4105-GF-A
+    footprint: Joshua:CONN_USBC_2
+    pins:
+    - pin: '1'
+      net: VBUS_SVC
+      mpn: USB4105-GF-A
+      footprint: Joshua:CONN_USBC_2
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: USB_SVC_DP
+      mpn: USB4105-GF-A
+      footprint: Joshua:CONN_USBC_2
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: USB_SVC_DM
+      mpn: USB4105-GF-A
+      footprint: Joshua:CONN_USBC_2
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: USB4105-GF-A
+      footprint: Joshua:CONN_USBC_2
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: USB_CC1
+      mpn: USB4105-GF-A
+      footprint: Joshua:CONN_USBC_2
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: USB_CC2
+      mpn: USB4105-GF-A
+      footprint: Joshua:CONN_USBC_2
+      variant: ALL
+      dnp: false
+  J_HDMI:
+    ref: J9
+    description: micro-HDMI setup output
+    mpn: 10118243-001RLF
+    footprint: Joshua:CONN_MHDMI_D
+    pins:
+    - pin: '1'
+      net: HDMI_D0P
+      mpn: 10118243-001RLF
+      footprint: Joshua:CONN_MHDMI_D
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: HDMI_D0N
+      mpn: 10118243-001RLF
+      footprint: Joshua:CONN_MHDMI_D
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: 10118243-001RLF
+      footprint: Joshua:CONN_MHDMI_D
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: HDMI_D1P
+      mpn: 10118243-001RLF
+      footprint: Joshua:CONN_MHDMI_D
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: HDMI_D1N
+      mpn: 10118243-001RLF
+      footprint: Joshua:CONN_MHDMI_D
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: GND
+      mpn: 10118243-001RLF
+      footprint: Joshua:CONN_MHDMI_D
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: HDMI_D2P
+      mpn: 10118243-001RLF
+      footprint: Joshua:CONN_MHDMI_D
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: HDMI_D2N
+      mpn: 10118243-001RLF
+      footprint: Joshua:CONN_MHDMI_D
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: GND
+      mpn: 10118243-001RLF
+      footprint: Joshua:CONN_MHDMI_D
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: HDMI_CLKP
+      mpn: 10118243-001RLF
+      footprint: Joshua:CONN_MHDMI_D
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: HDMI_CLKN
+      mpn: 10118243-001RLF
+      footprint: Joshua:CONN_MHDMI_D
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: GND
+      mpn: 10118243-001RLF
+      footprint: Joshua:CONN_MHDMI_D
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: HDMI_CEC
+      mpn: 10118243-001RLF
+      footprint: Joshua:CONN_MHDMI_D
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: HDMI_DDC_SCL
+      mpn: 10118243-001RLF
+      footprint: Joshua:CONN_MHDMI_D
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: HDMI_DDC_SDA
+      mpn: 10118243-001RLF
+      footprint: Joshua:CONN_MHDMI_D
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: HDMI_5V
+      mpn: 10118243-001RLF
+      footprint: Joshua:CONN_MHDMI_D
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: HDMI_HPD
+      mpn: 10118243-001RLF
+      footprint: Joshua:CONN_MHDMI_D
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: GND
+      mpn: 10118243-001RLF
+      footprint: Joshua:CONN_MHDMI_D
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: GND
+      mpn: 10118243-001RLF
+      footprint: Joshua:CONN_MHDMI_D
+      variant: ALL
+      dnp: false
+  SW_BOOT:
+    ref: SW1
+    description: BOOTMODE[10:3] DIP switch
+    mpn: 219-8LPSTR
+    footprint: Joshua:CONN_DIP8
+    pins:
+    - pin: '1'
+      net: BOOTMODE3
+      mpn: 219-8LPSTR
+      footprint: Joshua:CONN_DIP8
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: BOOTMODE4
+      mpn: 219-8LPSTR
+      footprint: Joshua:CONN_DIP8
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: BOOTMODE5
+      mpn: 219-8LPSTR
+      footprint: Joshua:CONN_DIP8
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: BOOTMODE6
+      mpn: 219-8LPSTR
+      footprint: Joshua:CONN_DIP8
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: BOOTMODE7
+      mpn: 219-8LPSTR
+      footprint: Joshua:CONN_DIP8
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: BOOTMODE8
+      mpn: 219-8LPSTR
+      footprint: Joshua:CONN_DIP8
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: BOOTMODE9
+      mpn: 219-8LPSTR
+      footprint: Joshua:CONN_DIP8
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: BOOTMODE10
+      mpn: 219-8LPSTR
+      footprint: Joshua:CONN_DIP8
+      variant: ALL
+      dnp: false
+  SW_REC:
+    ref: SW2
+    description: ''
+    mpn: PTS645VL39-2 LFS
+    footprint: Joshua:CONN_TACT
+    pins:
+    - pin: '1'
+      net: REC_BTN_N
+      mpn: PTS645VL39-2 LFS
+      footprint: Joshua:CONN_TACT
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: PTS645VL39-2 LFS
+      footprint: Joshua:CONN_TACT
+      variant: ALL
+      dnp: false
+  SW_RST:
+    ref: SW3
+    description: ''
+    mpn: PTS645VL39-2 LFS
+    footprint: Joshua:CONN_TACT
+    pins:
+    - pin: '1'
+      net: SW_RST_BTN_N
+      mpn: PTS645VL39-2 LFS
+      footprint: Joshua:CONN_TACT
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: PTS645VL39-2 LFS
+      footprint: Joshua:CONN_TACT
+      variant: ALL
+      dnp: false
+  J_SD:
+    ref: J4
+    description: microSD UHS-I socket
+    mpn: 104031-0811
+    footprint: Joshua:CONN_MICROSD
+    pins:
+    - pin: '5'
+      net: MMC1_CLK
+      mpn: 104031-0811
+      footprint: Joshua:CONN_MICROSD
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: MMC1_CMD
+      mpn: 104031-0811
+      footprint: Joshua:CONN_MICROSD
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: GND
+      mpn: 104031-0811
+      footprint: Joshua:CONN_MICROSD
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: SD_VDD
+      mpn: 104031-0811
+      footprint: Joshua:CONN_MICROSD
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: MMC1_SDCD
+      mpn: 104031-0811
+      footprint: Joshua:CONN_MICROSD
+      variant: ALL
+      dnp: false
+  J_SIM:
+    ref: J14
+    description: nano-SIM socket
+    mpn: 104224-0820
+    footprint: Joshua:CONN_NANOSIM
+    pins:
+    - pin: '1'
+      net: SIM_VDD
+      mpn: 104224-0820
+      footprint: Joshua:CONN_NANOSIM
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: SIM_RST
+      mpn: 104224-0820
+      footprint: Joshua:CONN_NANOSIM
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: SIM_CLK
+      mpn: 104224-0820
+      footprint: Joshua:CONN_NANOSIM
+      variant: FULL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: 104224-0820
+      footprint: Joshua:CONN_NANOSIM
+      variant: FULL
+      dnp: false
+    - pin: '5'
+      net: SIM_VDD
+      mpn: 104224-0820
+      footprint: Joshua:CONN_NANOSIM
+      variant: FULL
+      dnp: false
+    - pin: '6'
+      net: SIM_DATA
+      mpn: 104224-0820
+      footprint: Joshua:CONN_NANOSIM
+      variant: FULL
+      dnp: false
+  J_CAM:
+    ref: J7
+    description: 22-pin MIPI CSI-2 camera connector
+    mpn: FH12-22S-0.5SH(55)
+    footprint: Joshua:CONN_FPC22
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Joshua:CONN_FPC22
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Joshua:CONN_FPC22
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Joshua:CONN_FPC22
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Joshua:CONN_FPC22
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Joshua:CONN_FPC22
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Joshua:CONN_FPC22
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: CAM_EN
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Joshua:CONN_FPC22
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: CAM_GPIO1
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Joshua:CONN_FPC22
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Joshua:CONN_FPC22
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: MAIN_I2C2_SCL
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Joshua:CONN_FPC22
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: MAIN_I2C2_SDA
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Joshua:CONN_FPC22
+      variant: ALL
+      dnp: false
+    - pin: '22'
+      net: +3V3_CAM
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Joshua:CONN_FPC22
+      variant: ALL
+      dnp: false
+  J_EXP:
+    ref: J15
+    description: 2x10 1.27 mm expansion header
+    mpn: FTSH-110-01-L-DV-K
+    footprint: Joshua:CONN_EXP20
+    pins:
+    - pin: '1'
+      net: +3V3_SYS
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Joshua:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: +5V_SYS
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Joshua:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: MAIN_SPI0_CLK
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Joshua:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: MAIN_SPI0_MOSI
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Joshua:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: MAIN_SPI0_MISO
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Joshua:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: MAIN_SPI0_CS0
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Joshua:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: I2C_EXP_SCL
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Joshua:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: I2C_EXP_SDA
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Joshua:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: UART_EXP0_TX
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Joshua:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: UART_EXP0_RX
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Joshua:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: UART_EXP1_TX
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Joshua:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: UART_EXP1_RX
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Joshua:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: EPWM1A
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Joshua:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: EPWM1B
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Joshua:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: EQEP0A
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Joshua:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: EQEP0B
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Joshua:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: CAN1_H
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Joshua:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: CAN1_L
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Joshua:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: GND
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Joshua:CONN_EXP20
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Joshua:CONN_EXP20
+      variant: ALL
+      dnp: false
+  J_ETH2:
+    ref: J5
+    description: internal eth1 MDI + LED header
+    mpn: '0532611071'
+    footprint: Joshua:CONN_ETH2_10
+    pins:
+    - pin: '1'
+      net: ETH2_MDI0P
+      mpn: '0532611071'
+      footprint: Joshua:CONN_ETH2_10
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: ETH2_MDI0N
+      mpn: '0532611071'
+      footprint: Joshua:CONN_ETH2_10
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: ETH2_MDI1P
+      mpn: '0532611071'
+      footprint: Joshua:CONN_ETH2_10
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: ETH2_MDI1N
+      mpn: '0532611071'
+      footprint: Joshua:CONN_ETH2_10
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: ETH2_MDI2P
+      mpn: '0532611071'
+      footprint: Joshua:CONN_ETH2_10
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: ETH2_MDI2N
+      mpn: '0532611071'
+      footprint: Joshua:CONN_ETH2_10
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: ETH2_MDI3P
+      mpn: '0532611071'
+      footprint: Joshua:CONN_ETH2_10
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: ETH2_MDI3N
+      mpn: '0532611071'
+      footprint: Joshua:CONN_ETH2_10
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: LED_LINK
+      mpn: '0532611071'
+      footprint: Joshua:CONN_ETH2_10
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: LED_ACT
+      mpn: '0532611071'
+      footprint: Joshua:CONN_ETH2_10
+      variant: ALL
+      dnp: false
+  J_RINGP:
+    ref: J10
+    description: ''
+    mpn: '5051510400'
+    footprint: Joshua:CONN_PICOLOCK4
+    pins:
+    - pin: '1'
+      net: IR_A_P
+      mpn: '5051510400'
+      footprint: Joshua:CONN_PICOLOCK4
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: '5051510400'
+      footprint: Joshua:CONN_PICOLOCK4
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: IR_B_P
+      mpn: '5051510400'
+      footprint: Joshua:CONN_PICOLOCK4
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: '5051510400'
+      footprint: Joshua:CONN_PICOLOCK4
+      variant: ALL
+      dnp: false
+  J_RINGS:
+    ref: J11
+    description: IR ring signal cable connector
+    mpn: SM12B-GHS-TB
+    footprint: Joshua:CONN_GH12
+    pins:
+    - pin: '1'
+      net: +3V3_SYS
+      mpn: SM12B-GHS-TB
+      footprint: Joshua:CONN_GH12
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: SM12B-GHS-TB
+      footprint: Joshua:CONN_GH12
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: MAIN_I2C1_SCL
+      mpn: SM12B-GHS-TB
+      footprint: Joshua:CONN_GH12
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: MAIN_I2C1_SDA
+      mpn: SM12B-GHS-TB
+      footprint: Joshua:CONN_GH12
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: SM12B-GHS-TB
+      footprint: Joshua:CONN_GH12
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: MIC1_P
+      mpn: SM12B-GHS-TB
+      footprint: Joshua:CONN_GH12
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: MIC1_N
+      mpn: SM12B-GHS-TB
+      footprint: Joshua:CONN_GH12
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: MIC2_P
+      mpn: SM12B-GHS-TB
+      footprint: Joshua:CONN_GH12
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: MIC2_N
+      mpn: SM12B-GHS-TB
+      footprint: Joshua:CONN_GH12
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: GND
+      mpn: SM12B-GHS-TB
+      footprint: Joshua:CONN_GH12
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: GPIO_LED_REC
+      mpn: SM12B-GHS-TB
+      footprint: Joshua:CONN_GH12
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: GND
+      mpn: SM12B-GHS-TB
+      footprint: Joshua:CONN_GH12
+      variant: ALL
+      dnp: false
+  J_HEAT:
+    ref: J13
+    description: ''
+    mpn: S2B-PH-SM4-TB
+    footprint: Joshua:CONN_JSTPH2
+    pins:
+    - pin: '1'
+      net: +5V_SYS
+      mpn: S2B-PH-SM4-TB
+      footprint: Joshua:CONN_JSTPH2
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: HEAT_LOW
+      mpn: S2B-PH-SM4-TB
+      footprint: Joshua:CONN_JSTPH2
+      variant: ALL
+      dnp: false
+  J_ICR:
+    ref: J12
+    description: IR-cut filter actuator connector
+    mpn: SM02B-SRSS-TB
+    footprint: Joshua:CONN_JSTSH2
+    pins:
+    - pin: '1'
+      net: ICR_OUT1
+      mpn: SM02B-SRSS-TB
+      footprint: Joshua:CONN_JSTSH2
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: ICR_OUT2
+      mpn: SM02B-SRSS-TB
+      footprint: Joshua:CONN_JSTSH2
+      variant: ALL
+      dnp: false
+  J_JTAG:
+    ref: J3
+    description: TI cTI-20 JTAG header fitted on all variants
+    mpn: CTI-20-100-SMT
+    footprint: Joshua:CONN_CTI20
+    pins:
+    - pin: '1'
+      net: JTAG_TMS
+      mpn: CTI-20-100-SMT
+      footprint: Joshua:CONN_CTI20
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: JTAG_TDI
+      mpn: CTI-20-100-SMT
+      footprint: Joshua:CONN_CTI20
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: JTAG_TDO
+      mpn: CTI-20-100-SMT
+      footprint: Joshua:CONN_CTI20
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: JTAG_TMS
+      mpn: CTI-20-100-SMT
+      footprint: Joshua:CONN_CTI20
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: JTAG_TCK
+      mpn: CTI-20-100-SMT
+      footprint: Joshua:CONN_CTI20
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: JTAG_TDO
+      mpn: CTI-20-100-SMT
+      footprint: Joshua:CONN_CTI20
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: JTAG_TRSTn
+      mpn: CTI-20-100-SMT
+      footprint: Joshua:CONN_CTI20
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: JTAG_TDI
+      mpn: CTI-20-100-SMT
+      footprint: Joshua:CONN_CTI20
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: JTAG_TMS
+      mpn: CTI-20-100-SMT
+      footprint: Joshua:CONN_CTI20
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: GND
+      mpn: CTI-20-100-SMT
+      footprint: Joshua:CONN_CTI20
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: JTAG_TCK
+      mpn: CTI-20-100-SMT
+      footprint: Joshua:CONN_CTI20
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: GND
+      mpn: CTI-20-100-SMT
+      footprint: Joshua:CONN_CTI20
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: JTAG_TDO
+      mpn: CTI-20-100-SMT
+      footprint: Joshua:CONN_CTI20
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: JTAG_EMU0
+      mpn: CTI-20-100-SMT
+      footprint: Joshua:CONN_CTI20
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: JTAG_TCK
+      mpn: CTI-20-100-SMT
+      footprint: Joshua:CONN_CTI20
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: JTAG_EMU1
+      mpn: CTI-20-100-SMT
+      footprint: Joshua:CONN_CTI20
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: JTAG_TDI
+      mpn: CTI-20-100-SMT
+      footprint: Joshua:CONN_CTI20
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: MCU_PORz
+      mpn: CTI-20-100-SMT
+      footprint: Joshua:CONN_CTI20
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: JTAG_TMS
+      mpn: CTI-20-100-SMT
+      footprint: Joshua:CONN_CTI20
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: +3V3_SOC
+      mpn: CTI-20-100-SMT
+      footprint: Joshua:CONN_CTI20
+      variant: ALL
+      dnp: false
+  SW_TAMP:
+    ref: SW4
+    description: ''
+    mpn: D2F-01
+    footprint: Joshua:SW_TAMP_MICRO
+    pins:
+    - pin: '1'
+      net: TAMPER_N
+      mpn: D2F-01
+      footprint: Joshua:SW_TAMP_MICRO
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: D2F-01
+      footprint: Joshua:SW_TAMP_MICRO
+      variant: ALL
+      dnp: false
+  H1:
+    ref: H1
+    description: MAIN mounting hole FE
+    mpn: M3
+    footprint: Joshua:MountingHole_FE
+    pins:
+    - pin: '1'
+      net: FE
+      mpn: M3
+      footprint: Joshua:MountingHole_FE
+      variant: ALL
+      dnp: false
+  H2:
+    ref: H2
+    description: MAIN mounting hole FE
+    mpn: M3
+    footprint: Joshua:MountingHole_FE
+    pins:
+    - pin: '1'
+      net: FE
+      mpn: M3
+      footprint: Joshua:MountingHole_FE
+      variant: ALL
+      dnp: false
+  H3:
+    ref: H3
+    description: MAIN mounting hole FE
+    mpn: M3
+    footprint: Joshua:MountingHole_FE
+    pins:
+    - pin: '1'
+      net: FE
+      mpn: M3
+      footprint: Joshua:MountingHole_FE
+      variant: ALL
+      dnp: false
+  H4:
+    ref: H4
+    description: MAIN mounting hole FE
+    mpn: M3
+    footprint: Joshua:MountingHole_FE
+    pins:
+    - pin: '1'
+      net: FE
+      mpn: M3
+      footprint: Joshua:MountingHole_FE
+      variant: ALL
+      dnp: false
