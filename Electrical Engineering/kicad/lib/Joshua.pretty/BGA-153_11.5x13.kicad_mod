@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "8ca9030e-59c6-4e8e-b2c9-e3eb0d2236c3")
+		(uuid "e565ff02-5571-4ab5-ab7b-0747a09b2ccb")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "BGA-153_11.5x13"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "fd566bbb-bcfa-4426-a8a9-d5cf9256276e")
+		(uuid "f24d2c67-464e-420d-90ea-e5f020a8ca25")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "95b7db93-e7f1-4df1-bbb2-81ebe537c0cf")
+		(uuid "1e1d5af2-0437-4aaf-baa9-255f93e6c996")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "bbd45ca1-f06c-49f9-89d8-c14d6ec122c2")
+		(uuid "a53ba2ed-4b83-40dc-8441-77bac26cfebf")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -988,7 +988,7 @@
 		(uuid "e0ce46a4-52d1-4041-a1d1-9a5b25f582b7")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/BGA-153_11.5x13.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/BGA-153_11.5x13.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "362ffb31-2967-46d6-b52a-6b03f38581fb")
+		(uuid "94001766-1788-40e1-b62f-d0b2a0d0d14d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_RJ45_IP67"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "59434b1b-00f2-4e4d-9527-f4671a68c38c")
+		(uuid "cb6be71f-1d29-42fd-8160-fbf2f5e48dcf")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8d30dbf2-6f99-4b8c-9e30-75fe378cdea8")
+		(uuid "e5833f9f-adec-4cb8-99db-ad56c5500802")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "6fc46005-3cb0-447d-845e-8841d9b2c972")
+		(uuid "cd5a166d-a7bb-4ce0-bdce-6a0146b735ca")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -126,7 +126,7 @@
 		(uuid "2291c24f-7c9b-420d-be24-c9c9d02a3995")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/CONN_RJ45_IP67.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/CONN_RJ45_IP67.step"
 		(offset
 			(xyz 0 0 0)
 		)

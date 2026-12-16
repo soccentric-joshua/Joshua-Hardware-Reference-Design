@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "adf1c17a-290b-4fb0-b243-dc507f872594")
+		(uuid "676d0da7-fadf-4bb2-b9c3-b3f665d3e38d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "LED-0603"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "f0607999-5d50-4b2c-a0ac-b009d1b16f85")
+		(uuid "06b943e5-7b5b-4909-8333-bdb7dd243f58")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a693a605-a32b-415b-8525-7a9e551b4250")
+		(uuid "822a29b4-5345-4849-82fa-93221ed897a5")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8d4e1dd7-72d1-45d3-b3c1-fab67db5b683")
+		(uuid "0e803a4d-ca5c-4e1a-ac74-a58f34cc60a8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "8853eb01-6592-4550-b089-424b31dda392")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/LED-0603.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/LED-0603.step"
 		(offset
 			(xyz 0 0 0)
 		)

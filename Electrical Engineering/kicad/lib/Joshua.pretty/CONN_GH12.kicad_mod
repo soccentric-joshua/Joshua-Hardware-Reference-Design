@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "accfdf8d-33c1-4923-89e9-ca6c514d4079")
+		(uuid "55174bf1-2c83-4e5c-8469-148afae24959")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_GH12"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "449cc7a0-dff1-4dca-b600-43d4bf364990")
+		(uuid "c925216c-685b-4147-9eb6-9510e8dd1815")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "856b08ed-72a3-4ec8-8bc0-61f159c5ae60")
+		(uuid "6f0bded8-62e5-432b-9416-bdb32231218d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "22c65b14-0ee6-4149-8cd2-7b92ea920d20")
+		(uuid "6bfd103c-b482-445d-b8c5-58d3f8115b0e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -154,7 +154,7 @@
 		(uuid "b0ba59cd-1879-4eb6-a85d-735e91d103fd")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/CONN_GH12.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/CONN_GH12.step"
 		(offset
 			(xyz 0 0 0)
 		)

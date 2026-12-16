@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "05b6e70a-bc1a-4413-9346-4b09494ecbd1")
+		(uuid "8db57e9f-713b-4a2b-9b8b-e5dbe4728032")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "SOIC-8"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "6726c798-b7c4-4a29-9764-41e2b2f1a15c")
+		(uuid "a454554b-54ac-41f5-9e15-0ea1d752d6e5")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "23c6ec05-0fca-417d-beff-46107b8d794a")
+		(uuid "bdd472b8-8d70-447e-bf05-66ba007fb360")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1a036ffe-37a6-4658-83cc-7cc0bab0c129")
+		(uuid "0f3acd61-39b8-4fe7-be62-d1115c60944c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -126,7 +126,7 @@
 		(uuid "a3ba2a8b-5272-41d2-ba9d-4ee368bfb248")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/SOIC-8.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/SOIC-8.step"
 		(offset
 			(xyz 0 0 0)
 		)

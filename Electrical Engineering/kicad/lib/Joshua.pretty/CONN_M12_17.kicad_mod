@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "784242ce-3fb8-4463-b00f-ab0a37d9b921")
+		(uuid "a142df07-fcd8-4819-aeb3-378a8f668971")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_M12_17"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "399833fa-10f0-42e3-a45b-c8252cb71442")
+		(uuid "603ad378-4a0e-4302-bcb4-d347d640fb22")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "31ef850c-9c43-4410-a3db-54ac511c65fc")
+		(uuid "86b0ae75-ef6a-4701-8f13-ab05dc10ad59")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c188e1d8-a722-4197-92a0-dfd3ca675c16")
+		(uuid "f237df6b-b57c-47ed-a0b7-aad16184230c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -206,7 +206,7 @@
 		(uuid "73753586-3605-4ede-9537-073870e15f98")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/CONN_M12_17.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/CONN_M12_17.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "8ec1e9b1-a48e-4a9a-ac96-f7399e635f47")
+		(uuid "e3218ad2-645e-4dab-b426-51a6fdaf55e2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_USBC_2"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "baa5a393-ebea-458d-82a8-4442944fbd5b")
+		(uuid "6ba0fd92-278e-4862-b3fa-3a6233c4b082")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ce1b9256-b548-4324-8efa-ee228ee7923a")
+		(uuid "e12733f4-61cd-450c-8dfd-a9eb03c2e813")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "f76ca8cd-350b-4ab7-86d7-1b79430845ef")
+		(uuid "3c75580c-58a3-4707-9e8d-e246e22fcd38")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -112,7 +112,7 @@
 		(uuid "d45fac12-5296-4bb9-b86a-160df2d155ee")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/CONN_USBC_2.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/CONN_USBC_2.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "94853f57-3a0b-4537-8ddf-09f400a4831b")
+		(uuid "e42cbc63-a057-4ad5-b92f-63e51f2eb8a2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "SC70-5"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "66ec13ea-581a-4bed-b177-4ab78ae45411")
+		(uuid "f54ea292-f7c8-4369-9c15-b8471fe4a9ba")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3111193f-d699-4dde-8fe3-0916857ae68a")
+		(uuid "727a71b7-efd1-45e2-bd01-0e0c09882e72")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "72f33f13-13ba-42ff-b4d1-2cebd63cf015")
+		(uuid "f692956d-06e8-4fa7-a991-8c3edc036429")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -105,7 +105,7 @@
 		(uuid "8f53d2c2-4c18-4036-a7f1-8250250d1b4e")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/SC70-5.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/SC70-5.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "3f46759b-aadd-47c2-8181-3ffbe13e605f")
+		(uuid "4241ecd7-5a83-47fc-8f7a-57fd2ade9c33")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "QFN-28_5x5"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "cfe08863-9f32-4b6e-9148-73aca5be1958")
+		(uuid "ac2b6b14-7d36-4b36-9b52-b0687aba004a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c1dd8c4f-6ff6-4db6-8d59-78fb8104a226")
+		(uuid "66d141fb-da80-4b69-ab24-93420b169002")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "291492a8-dec5-4643-98c5-a14ade8e4c58")
+		(uuid "b2e412b7-1e15-4648-886c-cf63389c6613")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -266,7 +266,7 @@
 		(uuid "5118d002-fd72-4c0b-89bc-2a7b6b960093")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/QFN-28_5x5.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/QFN-28_5x5.step"
 		(offset
 			(xyz 0 0 0)
 		)

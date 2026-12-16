@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "5d3d8d0c-ec23-47c5-9e85-01f053c28db8")
+		(uuid "45182bc2-f487-47ee-a5d4-a9d45aa3f84d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "WSON-8"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "c1919ef4-b43c-4474-9fa5-89044dca5f33")
+		(uuid "70c0d74f-3e86-4643-9d80-594e5f7753eb")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5e77a7cd-8d1c-4b59-8d32-01e1cffcf1f0")
+		(uuid "12ba4b6e-513c-4562-88d2-51ea83e1f8a9")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3ee6c312-8c76-4011-8305-00d296aa0456")
+		(uuid "9d336ffb-419b-48dd-994f-9a8a17bb1196")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -126,7 +126,7 @@
 		(uuid "e7eabca7-168a-4a32-998e-e2f011ac927b")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/WSON-8.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/WSON-8.step"
 		(offset
 			(xyz 0 0 0)
 		)

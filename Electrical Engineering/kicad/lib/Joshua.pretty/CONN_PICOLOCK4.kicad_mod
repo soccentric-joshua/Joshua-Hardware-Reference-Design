@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "95160f17-1714-4d69-8e5d-b71cbe9d1ab2")
+		(uuid "5a9c5e13-3cc0-4c0d-9d98-7624b44c29f6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_PICOLOCK4"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "3bbc61bb-f462-4eef-9676-172aa86f7407")
+		(uuid "efe2ff57-e290-4ce9-8b06-5f0d7bb23f01")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c44299a7-5814-48fd-af9f-b4ecbee3d770")
+		(uuid "c84af7b1-8448-4a99-8cc2-036e920a762c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "70492bb1-146f-4618-888c-133eace82dfe")
+		(uuid "907b76d7-101d-4fc9-96aa-1f2d00b7de59")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -98,7 +98,7 @@
 		(uuid "3101e493-7ab0-4417-9278-875335f610f0")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/CONN_PICOLOCK4.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/CONN_PICOLOCK4.step"
 		(offset
 			(xyz 0 0 0)
 		)

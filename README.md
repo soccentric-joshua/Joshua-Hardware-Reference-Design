@@ -1,8 +1,8 @@
-# Joshua-Hardware-Reference-Design (rev-A)
+# Joshua-Hardware-Reference-Design
 
-Generated output. Do not edit by hand; regenerate from the SoCcentric generator.
+Joshua rev-A: TI AM62A7 edge-AI box camera MAIN board and enclosure.
 
-- `Electrical Engineering/` KiCad project, fabrication files, BOM, assembly, reports, manufacturing zip
-- `Mechanical Engineering/` FreeCAD model, STEP/STL, drawings, labels, fit check, enclosure zip
+![Joshua PCB, 3D view](Electrical%20Engineering/images/Joshua-pcb.png)
 
-`interface.yaml` is the shared EE/ME contract; both copies are identical.
+- [Electrical Engineering](Electrical%20Engineering/)
+- [Mechanical Engineering](Mechanical%20Engineering/)

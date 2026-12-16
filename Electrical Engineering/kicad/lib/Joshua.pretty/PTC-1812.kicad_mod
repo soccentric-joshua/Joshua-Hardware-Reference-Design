@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "6dfef691-21ac-41af-9f64-c02fb7085bcd")
+		(uuid "9b38f3f4-b99d-403c-9398-9b89c54af910")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "PTC-1812"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "43e84cda-a754-4218-a94c-fd0b06e06480")
+		(uuid "8bd68e8a-636d-4960-a0da-b4c269e2df49")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "87ebcbe0-4311-4585-a3be-22af1d909325")
+		(uuid "bf305543-acb9-4700-a566-f16cb060aaf9")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c1a2633a-8c35-4744-ac56-faa333fc4f4a")
+		(uuid "3eb9b8b6-30c3-4e29-8dc8-09c7f8d6ac22")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "66dc7578-d7c7-4074-8043-1f8e50570710")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/PTC-1812.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/PTC-1812.step"
 		(offset
 			(xyz 0 0 0)
 		)

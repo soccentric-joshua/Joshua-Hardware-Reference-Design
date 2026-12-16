@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "53b5347d-1e4f-4e24-b075-72eed22e3392")
+		(uuid "c4dd5650-4dbf-44d0-8e02-7db847f310e4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "BRIDGE-4_4x5"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "1344792b-2468-44b0-8af7-6e58d335fd73")
+		(uuid "9e465eb0-0960-4fb9-9bf5-774587b686dc")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "fe87a96a-a446-4ed9-8497-1053d1850d28")
+		(uuid "4c964bec-95d0-491d-9882-8c0537c1f4d6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "cf8cda6f-be22-4b48-b4f4-2be7f1943a88")
+		(uuid "c8b2ed70-e63a-402e-8688-f11f42dec001")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -98,7 +98,7 @@
 		(uuid "2467a8e6-95c6-4eeb-a44a-2365cb4093f4")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/BRIDGE-4_4x5.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/BRIDGE-4_4x5.step"
 		(offset
 			(xyz 0 0 0)
 		)

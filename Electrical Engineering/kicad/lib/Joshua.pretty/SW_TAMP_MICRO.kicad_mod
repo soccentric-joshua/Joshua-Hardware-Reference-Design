@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "0afeb5a3-3f6a-4730-98f1-9394bdad6ddf")
+		(uuid "5f9ea6e7-56aa-49c7-a45c-cd3773a93322")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "SW_TAMP_MICRO"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "952146ed-a9f8-42cc-827d-3eead800651d")
+		(uuid "22dc026e-8cf9-4f8d-97f8-850586e6324f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b915bf31-7dfc-4e68-b5de-919b6b1d2936")
+		(uuid "e4dfb073-1089-4080-afb9-6dd511cfce1d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "f902ceb8-5427-43f4-930f-f632852c1173")
+		(uuid "637e95db-18af-4f20-86b3-b8b862c902d2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "e47457c7-4d5b-450b-a0cf-1dd60ff91c90")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/SW_TAMP_MICRO.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/SW_TAMP_MICRO.step"
 		(offset
 			(xyz 0 0 0)
 		)

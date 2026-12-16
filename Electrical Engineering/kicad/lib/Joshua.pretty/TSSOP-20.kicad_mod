@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "fb095a83-1ee1-42f4-8554-df6dd2fc4619")
+		(uuid "706c4c2d-bfc5-4f80-ae39-dff0a38e2edf")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "TSSOP-20"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "866b0154-4469-4b41-b093-85406fb1e953")
+		(uuid "1fc683ae-ff94-4c15-95d1-9fa738d659c4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "be4ae9a0-d1ca-473e-84be-63af8a93fb7f")
+		(uuid "f4ee1599-5919-4ecb-a0fa-c40bb0a34d75")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7ea85811-826d-4d90-98eb-528d0f71505f")
+		(uuid "8f8a3039-76d2-4677-b4ec-6320d6174a8b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -210,7 +210,7 @@
 		(uuid "3a461f91-ba6d-455e-aa76-a077b0764709")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/TSSOP-20.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/TSSOP-20.step"
 		(offset
 			(xyz 0 0 0)
 		)

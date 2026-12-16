@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "acd6b697-7d38-4f06-a935-2d722c9f32c9")
+		(uuid "499511ed-86a4-4061-aa98-5577530f466e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "MSOP-10"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "66ca2138-dddb-43cd-937b-35e49490f875")
+		(uuid "7bb1b6f7-cee2-4dbe-9743-6c9e0a5cd661")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1ca71047-e61c-4923-ae71-519f29acd1f5")
+		(uuid "371f99c7-7b3e-4b8a-96e2-f53a12db811b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "160ce032-efb4-4ebe-9500-595f7fe22f6f")
+		(uuid "e7b7ad55-7a2f-435f-960f-826ced1444bb")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -140,7 +140,7 @@
 		(uuid "0714013b-f41b-4c78-af5c-cf0cf244f68a")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/MSOP-10.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/MSOP-10.step"
 		(offset
 			(xyz 0 0 0)
 		)

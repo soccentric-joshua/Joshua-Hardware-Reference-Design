@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "77236106-1434-42ee-97f0-46435621c26f")
+		(uuid "8491d721-195b-4015-a6d5-edc211008e95")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "SOIC-20W"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "0b6a4d8b-9edb-4116-ab1d-7ae468837179")
+		(uuid "ebfdd713-d0c6-4c61-b223-f9db362a024b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b69279c9-b0aa-4a08-99da-8dd9dec0d2c0")
+		(uuid "ca9b2157-8c66-448b-a623-78ed23ec18af")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c6347d92-a1ef-4423-841b-3549de777669")
+		(uuid "200e51e9-6f0c-4ea2-b92a-7065becb3973")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -210,7 +210,7 @@
 		(uuid "578685e3-c8cc-401e-94e4-b44268962e1c")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/SOIC-20W.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/SOIC-20W.step"
 		(offset
 			(xyz 0 0 0)
 		)

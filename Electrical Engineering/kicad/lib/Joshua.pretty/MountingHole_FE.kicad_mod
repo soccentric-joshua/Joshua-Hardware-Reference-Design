@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "2640cdd4-b7a5-4265-9e20-7882e327509a")
+		(uuid "42cefaa0-f8ff-4fd6-b566-e9e5c5a9ba37")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "MountingHole_FE"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "a39879c6-7dd1-4d0e-8e08-898c0e9e95f1")
+		(uuid "08545595-4788-4204-9663-c44ae41070cc")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a00eff6b-c440-4cf2-b36e-279c18992870")
+		(uuid "75404f71-2732-477d-aec6-1b55926f9201")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "560bb6f9-2288-4227-8263-68f07bc71794")
+		(uuid "817be5c9-2be1-4662-b5a1-2cf38d498d67")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -78,7 +78,7 @@
 		(uuid "ee32a794-4edc-4319-bee9-fa6fc9234fbf")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/MountingHole_FE.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/MountingHole_FE.step"
 		(offset
 			(xyz 0 0 0)
 		)

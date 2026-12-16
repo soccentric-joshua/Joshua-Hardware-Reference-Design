@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "07344e36-6fd5-4657-896b-97993001f0f1")
+		(uuid "0fe6bad0-5c7a-4fab-b5cc-1f94df61de31")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_NANOSIM"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "037a20f8-9bd7-449e-9e52-80d11641b4ed")
+		(uuid "8119003e-90bb-4395-8bd7-4a7694a0e2ad")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b26aada6-d1a3-411c-8b4e-d80ad08b6fe7")
+		(uuid "8720ad12-93e8-4aaa-bde0-7d9905baee27")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5c5620dd-5a5a-4969-9420-5054614f8a2c")
+		(uuid "468e8f88-bd3e-4f60-b27e-e3f5d45b0d70")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -112,7 +112,7 @@
 		(uuid "88986468-f73b-4385-8598-c81f149e25cc")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/CONN_NANOSIM.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/CONN_NANOSIM.step"
 		(offset
 			(xyz 0 0 0)
 		)

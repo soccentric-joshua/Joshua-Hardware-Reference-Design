@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "9666aeb8-1a50-4b39-9e9f-b8b5acdd5463")
+		(uuid "52a851ee-5b44-4aae-8f4c-c66320c43634")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_JSTSH2"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "21497188-8348-4a15-9b1b-7611623db8d1")
+		(uuid "6ace3650-1b47-400f-9e91-08603972b0fd")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "99b9c33c-576f-4609-b832-16bb22ffbd01")
+		(uuid "be87610c-ebc4-4af9-bef4-f1f2501193ef")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b9dbc6e2-75a3-49d4-9f08-01e3f13dee1f")
+		(uuid "3827af09-fa13-41f6-9ce8-b68d74fb1922")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "d3971a58-32be-46bd-b467-dff72cf05173")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/CONN_JSTSH2.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/CONN_JSTSH2.step"
 		(offset
 			(xyz 0 0 0)
 		)

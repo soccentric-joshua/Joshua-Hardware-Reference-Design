@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "f04a0816-db87-4d9f-961f-00a058014e90")
+		(uuid "3bde6966-f85f-4d29-a0d6-27ecdeb69dc9")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_MICROSD"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "90951fc1-3d57-42e1-9078-8d32a15e787d")
+		(uuid "ac32ff21-7b11-4bd7-bac1-56fdb5ba5e00")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8224de39-9980-4402-bed9-1323f399d62d")
+		(uuid "328d177b-b0ca-4693-86a5-38ecc7b12f49")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "31087a46-ba45-4d18-a268-e4dc07b6fcf6")
+		(uuid "a26e65a5-d8f7-4aab-ae64-76cd842a7f0f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -133,7 +133,7 @@
 		(uuid "331f2a13-f82c-4460-ba15-0ae8295ce4db")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/CONN_MICROSD.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/CONN_MICROSD.step"
 		(offset
 			(xyz 0 0 0)
 		)

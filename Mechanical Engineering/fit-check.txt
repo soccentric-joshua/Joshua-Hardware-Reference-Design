@@ -1,9 +1,9 @@
 Joshua rev-A enclosure - 11-point fit check
-model: /work/build/enclosure/Joshua-Enclosure.FCStd
-params: /work/enclosure/params.csv
-PCB STEP: /work/build/3d/Joshua.step
-PCB SHA256: 808152bd2f26e75b673b25ee312c1f56e5de0fd2d79cef4410014c768980086f
-RING STEP: /work/build/3d/Joshua-IR.step
+model: /repo/platforms/joshua/build/.work/enclosure/Joshua-Enclosure.FCStd
+params: /repo/platforms/joshua/enclosure/params.csv
+PCB STEP: /repo/platforms/joshua/build/.work/3d/Joshua.step
+PCB SHA256: f1218a5a8e607a9f2d825b5df7960a435b27725da7089ed6378615796cc4af8e
+RING STEP: /repo/platforms/joshua/build/.work/3d/Joshua-IR.step
 RING SHA256: n/a (ring STEP not built)
 envelope: 78.0 x 143.6 x 83.0 mm
 

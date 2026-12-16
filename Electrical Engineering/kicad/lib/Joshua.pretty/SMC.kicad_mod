@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "27a6243a-6618-4258-a38e-2449e22bcbab")
+		(uuid "c3a9b3cd-b123-4a10-a66c-d075101bc76c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "SMC"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "c065b693-d402-41cc-82e8-df0c2fe1a596")
+		(uuid "a74c0c0a-e2b9-49ae-b750-9e93e992eeb3")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7ecbb654-c115-40d2-877b-6f9058b32740")
+		(uuid "2d381b94-2c7a-4db1-b393-f9a69c0ff73a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "93ddb650-8c56-4c11-bbd2-4738a36e7bb6")
+		(uuid "429cfb5d-e865-44af-82fe-bdfe0765a2ca")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "07e4aad1-996c-41e0-8d62-5273245c80b4")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/SMC.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/SMC.step"
 		(offset
 			(xyz 0 0 0)
 		)

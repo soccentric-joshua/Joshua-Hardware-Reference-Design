@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "701e5d8e-db9d-4b25-a756-8719e92a1fa2")
+		(uuid "2a6643b0-37e3-4760-87fc-58d92ea3f872")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CPH3225"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "77a34732-f965-4e88-8109-5d388ada5376")
+		(uuid "2f1b7d74-86e9-451f-80f2-5d48b5b35724")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "95c84066-4cfe-4e29-aacf-e27bec350c48")
+		(uuid "3fdd4a12-a675-46fc-b60e-8b94714b73d3")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "66f8a036-acb1-4fc8-95c3-908134da20a6")
+		(uuid "b396635b-41bb-4644-934a-425b7b65ec83")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "0f0aa669-0c42-4275-8fa2-0bbb2bd0ee98")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/CPH3225.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/CPH3225.step"
 		(offset
 			(xyz 0 0 0)
 		)

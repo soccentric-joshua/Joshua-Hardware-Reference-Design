@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "a88dcc36-ef93-47b8-a67d-f3bb7a86d269")
+		(uuid "ff4a6632-2a61-43c9-8b46-647d90c0c7e2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "TRANSFORMER-16_10x12"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "d45906f9-2b56-4721-9cf2-347743d1a2a6")
+		(uuid "a8e98c1b-590d-4da9-96c0-b22bb2660ae4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "f1173eec-ad6c-42e4-a0c5-d6cdbc4b5672")
+		(uuid "feffd0a7-774d-40a4-8c41-508a49f4a756")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2a94d5f6-9a92-4f30-903d-57df8e2f7064")
+		(uuid "a2902e6c-754a-4451-955d-60b17f55b017")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -182,7 +182,7 @@
 		(uuid "c9acecb8-689f-4548-9e38-7415b691b89a")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/TRANSFORMER-16_10x12.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/TRANSFORMER-16_10x12.step"
 		(offset
 			(xyz 0 0 0)
 		)

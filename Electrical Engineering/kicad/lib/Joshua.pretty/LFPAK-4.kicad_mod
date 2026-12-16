@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "67fdeaf9-1fa0-401b-829d-951619b1f5bc")
+		(uuid "a303e974-da2c-457f-9b28-e7fb59142047")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "LFPAK-4"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "970f95e3-0df9-4c52-9ef1-953f8ecbd654")
+		(uuid "93a6e7e9-e8eb-4ebf-a62e-bf62c57496c5")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "6366bb5c-4e15-4914-b8da-76ae3fd7cc22")
+		(uuid "02d07071-57de-42be-8d0d-93fb3a8abf77")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d37ca0c0-2c62-4708-9762-4b8b9f8b7c36")
+		(uuid "b82fb6c9-92a5-4a01-826d-4ad7b3eba224")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -98,7 +98,7 @@
 		(uuid "3d793324-d441-4844-90e8-4ddcbdd17e0f")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/LFPAK-4.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/LFPAK-4.step"
 		(offset
 			(xyz 0 0 0)
 		)

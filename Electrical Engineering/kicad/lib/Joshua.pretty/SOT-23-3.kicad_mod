@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "ae2d052e-0499-49d9-ab85-6c2a027a9edd")
+		(uuid "d839f124-8fc4-4dd1-b407-170a982d0107")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "SOT-23-3"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "b2375aa2-8294-44c4-a335-f776c18fe012")
+		(uuid "8621ccfe-8a0b-4062-81ad-ffd51ef643d4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9eb40a3b-36ab-4148-b759-8a47e69df9db")
+		(uuid "1d3540bd-5699-49db-811c-5afc977465d8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "09c58231-dbb4-447f-af6d-a3f5998941ac")
+		(uuid "00943ac5-2c2a-46d7-8f05-cfc26d617f01")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -91,7 +91,7 @@
 		(uuid "c6341957-1f11-4bb0-b7c3-82aa18285806")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/SOT-23-3.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/SOT-23-3.step"
 		(offset
 			(xyz 0 0 0)
 		)

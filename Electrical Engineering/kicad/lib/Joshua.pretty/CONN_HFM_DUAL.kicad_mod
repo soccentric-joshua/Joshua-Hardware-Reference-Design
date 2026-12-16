@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "9bb8a15e-e8f0-4016-956e-feeb312f52e5")
+		(uuid "dea1b0d7-0b69-4bb1-8f1b-7fcb98bb89c5")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_HFM_DUAL"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "bb2d3285-4d43-45bf-942c-e3c10a365849")
+		(uuid "9cbae2bd-9eb1-45af-b744-42cf85dcfad1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "fb20ba4f-6af0-47e7-a913-2121c2355322")
+		(uuid "0f420958-e371-4267-88d6-d73fcf51565f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9852fa96-e77a-417d-af17-e51dfd544c68")
+		(uuid "3e0c251a-c86b-4281-b342-d03ce4f57d40")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -134,7 +134,7 @@
 		(uuid "47cfbaa6-03d2-4137-ba46-98de41ea781e")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/CONN_HFM_DUAL.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/CONN_HFM_DUAL.step"
 		(offset
 			(xyz 0 0 0)
 		)

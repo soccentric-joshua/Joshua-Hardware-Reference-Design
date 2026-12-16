@@ -84,22 +84,22 @@ internal_parts:   # size = [X, Y] body incl. pads; height above its board face
   - {ref: U_EMMC, desc: "eMMC 5.1 32 GB, JEDEC 153-ball 11.5 x 13, Tc -40…+105 °C (MMC0 8-bit HS200)", mpn: "Micron MTFC32G… automotive-temperature grade ⚠ (one PN + one land-pattern-identical alternate, EE §5.1)", x: 56.0, y: 64.0, size: [11.5, 13.0], height: 1.0, rot: 0, side: top}
   - {ref: U_OSPI, desc: "Octal SPI NOR 64 MB 1.8 V (primary boot)", mpn: "Infineon S28HS512TGABHI010 ⚠", x: 54.0, y: 80.0, size: [8.0, 6.0], height: 1.2, rot: 0, side: top}
   - {ref: U_PHY1, desc: "DP83867IR RGMII GbE PHY -> T_ETH -> J_ETH (eth0)", mpn: "TI DP83867IRRGZR", x: 38.0, y: 42.0, size: [7.0, 7.0], height: 1.0, rot: 0, side: top}
-  - {ref: T_ETH,  desc: "PoE-rated 1G magnetics; line side x < 22 (PoE primary), PHY side x > 22", mpn: "Pulse HX1260FNL ⚠", x: 22.0, y: 33.0, size: [12.0, 15.0], height: 6.0, rot: 0, side: top}
-  - {ref: U_PD,   desc: "TPS23730 PoE PD (Type 3, Class 6) + active-clamp flyback controller (primary side)", mpn: "TI TPS23730RMTR", x: 9.0, y: 41.0, size: [5.0, 7.0], height: 1.0, rot: 0, side: top}
+  - {ref: T_ETH,  desc: "PoE-rated 1G magnetics; line side x < 22 (PoE primary), PHY side x > 22", mpn: "Pulse HX1260FNL ⚠", x: 22.0, y: 32.2, size: [12.0, 15.0], height: 6.0, rot: 0, side: top}
+  - {ref: U_PD,   desc: "TPS23730 PoE PD (Type 3, Class 6) + active-clamp flyback controller (primary side)", mpn: "TI TPS23730RMTR", x: 6.8, y: 41.0, size: [5.0, 7.0], height: 1.0, rot: 0, side: top}
   - {ref: D_BR1,  desc: "PoE bridge, data pairs", mpn: "per TPS23730EVM ⚠ (≥ 100 V, ≥ 2 A)", x: 6.0, y: 34.0, size: [4.0, 5.0], height: 1.5, rot: 0, side: top}
   - {ref: D_BR2,  desc: "PoE bridge, spare pairs", mpn: "per TPS23730EVM ⚠ (≥ 100 V, ≥ 2 A)", x: 5.0, y: 51.0, size: [4.0, 5.0], height: 1.5, rot: 0, side: top}
   - {ref: D_TVSP, desc: "PoE input TVS", mpn: "Littelfuse SMAJ58A", x: 10.0, y: 28.0, size: [5.0, 3.0], height: 2.3, rot: 0, side: top}
-  - {ref: T_PD,   desc: "PoE flyback transformer 12 V / 3 A, 1.5 kV; primary pins x < 22, secondary x > 22", mpn: "per TPS23730 Class 6 EVM ⚠ (Coilcraft / Würth)", x: 19.0, y: 47.5, size: [14.0, 14.0], height: 11.0, rot: 0, side: top}
+  - {ref: T_PD,   desc: "PoE flyback transformer 12 V / 3 A, 1.5 kV; primary pins x < 22, secondary x > 22", mpn: "per TPS23730 Class 6 EVM ⚠ (Coilcraft / Würth)", x: 18.2, y: 47.5, size: [14.0, 14.0], height: 11.0, rot: 0, side: top}
   - {ref: U_WIFI, desc: "TI CC3301 Wi-Fi 6 + BLE 5.4 (SDIO on MMC2 1.8 V, UART for BLE), 2x U.FL", mpn: "TI CC3301MOD ⚠ (chip-down CC3301ENJARSBR only with logged RF test plan)", x: 52.0, y: 44.0, size: [10.0, 10.0], height: 2.2, rot: 0, side: top}
   - {ref: U_DES,  desc: "DS90UB954-Q1 dual FPD-Link III deserializer -> CSI-2 4-lane", mpn: "TI DS90UB954TRGZRQ1", x: 61.0, y: 22.0, size: [7.0, 7.0], height: 1.0, rot: 0, side: top, variant: FULL}
-  - {ref: U_485,  desc: "ADM2587E isolated RS-485 (straddles the field barrier y = 28)", mpn: "ADI ADM2587EBRWZ", x: 36.0, y: 28.0, size: [13.0, 7.5], height: 2.65, rot: 90, side: top}
-  - {ref: U_ISOCAN, desc: "ISOW1044 isolated CAN FD + isolated power (straddles y = 28)", mpn: "TI ISOW1044DFMR ⚠", x: 49.5, y: 28.0, size: [13.0, 7.5], height: 2.65, rot: 90, side: top}
+  - {ref: U_485,  desc: "ADM2587E isolated RS-485 (straddles the field barrier y = 28)", mpn: "ADI ADM2587EBRWZ", x: 36.0, y: 29.0, size: [13.0, 7.5], height: 2.65, rot: 90, side: top}
+  - {ref: U_ISOCAN, desc: "ISOW1044 isolated CAN FD + isolated power (straddles y = 28)", mpn: "TI ISOW1044DFMR ⚠", x: 49.5, y: 29.0, size: [13.0, 7.5], height: 2.65, rot: 90, side: top}
   - {ref: U_DI,   desc: "ISO1212 dual 24 V DI (field side referenced to DI_COM)", mpn: "TI ISO1212DBQR", x: 36.0, y: 28.0, size: [6.0, 5.0], height: 1.75, rot: 90, side: bottom}
   - {ref: U_DO1,  desc: "Photo-MOS relay DO1", mpn: "Panasonic AQY212EH ⚠", x: 44.0, y: 28.0, size: [4.4, 4.0], height: 2.1, rot: 90, side: bottom}
   - {ref: U_DO2,  desc: "Photo-MOS relay DO2", mpn: "Panasonic AQY212EH ⚠", x: 50.0, y: 28.0, size: [4.4, 4.0], height: 2.1, rot: 90, side: bottom}
   - {ref: U_LTE,  desc: "LTE Cat-1 bis module (USB1)", mpn: "Quectel EG915U-EU / -LA by region ⚠", x: 52.0, y: 86.0, size: [17.7, 15.8], height: 2.4, rot: 0, side: bottom, variant: FULL}
-  - {ref: U_PHY2, desc: "DP83867IR RGMII GbE PHY (eth1), bottom; MDI on L10 over a GND flood on L9", mpn: "TI DP83867IRRGZR", x: 51.0, y: 46.0, size: [7.0, 7.0], height: 1.0, rot: 0, side: bottom}
-  - {ref: T_ETH2, desc: "1G magnetics for eth1 (non-PoE)", mpn: "Pulse HX1188FNL ⚠", x: 50.0, y: 57.0, size: [10.0, 12.0], height: 6.0, rot: 0, side: bottom}
+  - {ref: U_PHY2, desc: "DP83867IR RGMII GbE PHY (eth1), bottom; MDI on L10 over a GND flood on L9", mpn: "TI DP83867IRRGZR", x: 50.6, y: 46.2, size: [7.0, 7.0], height: 1.0, rot: 0, side: bottom}
+  - {ref: T_ETH2, desc: "1G magnetics for eth1 (non-PoE)", mpn: "Pulse HX1188FNL ⚠", x: 49.2, y: 57.0, size: [10.0, 12.0], height: 6.0, rot: 0, side: bottom}
   - {ref: J_ETH2, desc: "eth1 internal 10-pin post-magnetics MDI + LED header (pigtail RJ45 accessory)", mpn: "Molex 0532611071 ⚠", x: 40.0, y: 40.0, size: [15.0, 4.0], height: 5.5, rot: 0, side: bottom}
   - {ref: U_HDMI, desc: "ITE IT66121FN DPI -> HDMI transmitter (same part as TI's AM62x/AM62A starter kits)", mpn: "ITE IT66121FN ⚠", x: 54.0, y: 72.0, size: [9.0, 9.0], height: 0.9, rot: 0, side: bottom}
   - {ref: U_FT,   desc: "FT4232HQ (cable-powered +3V3_SVC)", mpn: "FTDI FT4232HQ", x: 36.0, y: 93.0, size: [9.0, 9.0], height: 0.9, rot: 0, side: bottom}
@@ -133,7 +133,7 @@ heat_sources:
   - {id: HS_PMIC, part: U_PMIC, side: top, x: 14.0, y: 62.0, size_x: 8.0, size_y: 8.0, top_z_from_pcb_top: 1.0, w_typ: 0.6, w_max: 1.2, interface: "stepped pedestal + 1.5 mm gap pad"}
   - {id: HS_DDR,  part: U_DDR,  side: top, x: 35.0, y: 80.0, size_x: 10.0, size_y: 14.5, top_z_from_pcb_top: 1.0, w_typ: 0.4, w_max: 0.8, interface: "pedestal + 1.5 mm gap pad"}
   - {id: HS_5V,   part: U_5V,   side: top, x: 18.0, y: 74.0, size_x: 6.0, size_y: 6.0, top_z_from_pcb_top: 1.0, w_typ: 0.4, w_max: 1.2, interface: "PMIC pedestal extension + 1.5 mm gap pad"}
-  - {id: HS_TPD,  part: T_PD,   side: top, x: 19.0, y: 47.5, size_x: 14.0, size_y: 14.0, top_z_from_pcb_top: 11.0, w_typ: 1.0, w_max: 2.5, interface: "air; 13.4 mm to the upper shell"}
+  - {id: HS_TPD,  part: T_PD,   side: top, x: 18.2, y: 47.5, size_x: 14.0, size_y: 14.0, top_z_from_pcb_top: 11.0, w_typ: 1.0, w_max: 2.5, interface: "air; 13.4 mm to the upper shell"}
   - {id: HS_LTE,  part: U_LTE,  side: bottom, x: 52.0, y: 86.0, size_x: 17.7, size_y: 15.8, top_z_from_pcb_top: -2.4, w_typ: 0.5, w_max: 1.5, interface: "PCB planes + air (bottom side faces the open lower shell)"}
   - {id: HS_IR,   part: ring_board, side: ring, w_typ: 0.0, w_max: 4.8, interface: "IMS ring -> 0.5 mm gap pad -> front bulkhead (aluminium)"}
   - {id: HS_HEAT, part: J_HEAT, side: window, w_typ: 0.0, w_max: 5.0, interface: "heater film on the window inner face (outside the print ring)"}

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "7ad5caa1-b22a-4919-8d44-89c075ddfabc")
+		(uuid "93027ef7-957c-4655-9fdd-354d06de3167")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_DIP8"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "54ec509f-7e4c-4b76-a519-357386a058a3")
+		(uuid "e4feb93d-3d06-4927-a98c-5dc8956d2c9c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "914a3a96-4bdb-4a20-9d6a-8d362955bd65")
+		(uuid "d832a6d0-2c22-4b75-974f-c92f1a2b6891")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "14446669-0b7f-408a-93c2-7cda3369f415")
+		(uuid "7424313b-2738-47c0-8a82-49f49965d1d3")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -126,7 +126,7 @@
 		(uuid "52ca54aa-3c78-4c80-8302-ec93e71799a4")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/CONN_DIP8.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/CONN_DIP8.step"
 		(offset
 			(xyz 0 0 0)
 		)

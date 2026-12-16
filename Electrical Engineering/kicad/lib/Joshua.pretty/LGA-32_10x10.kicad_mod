@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "53284d9d-077d-429b-901d-b07e8616beb1")
+		(uuid "6f92a4e6-80d5-4e6b-8402-2ef95de1000e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "LGA-32_10x10"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "74b0d1f0-ea4a-4df3-9ce7-2e393ef16561")
+		(uuid "79263a73-8e63-4c16-a838-176884e50fe1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "98f28b33-17c4-41d6-9682-d65e7060f7b4")
+		(uuid "7a32e61f-032a-44f4-a995-19e684a48ee9")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7bc8ed94-7156-4542-84e9-447211066194")
+		(uuid "ff406b69-c147-4964-a8c2-6c4bac7056d9")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -262,7 +262,7 @@
 		(uuid "1c7c15f3-9e1b-47f1-b10e-2160604dfc6c")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/LGA-32_10x10.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/LGA-32_10x10.step"
 		(offset
 			(xyz 0 0 0)
 		)

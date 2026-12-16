@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "05eb6d6f-4487-446d-ad55-92fc6e197692")
+		(uuid "161b50b3-5263-495c-b027-9a8eaa15d02b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_FPC22"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "60c704ba-7c3c-4b58-a16e-b52dc3a47bdb")
+		(uuid "41daf0f8-65d3-4163-90a6-c96fb924258e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5faf19c1-6d0d-446d-95ff-a218aadfe343")
+		(uuid "107df4d2-6d0d-402f-921d-171b403da6d6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "18a29215-0d34-47d3-aae1-501b820c40d9")
+		(uuid "f43ffeb9-87b7-4da2-9438-afeba1d69105")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -224,7 +224,7 @@
 		(uuid "3fe7882d-368d-4361-9c88-0d24727532c1")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/CONN_FPC22.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/CONN_FPC22.step"
 		(offset
 			(xyz 0 0 0)
 		)

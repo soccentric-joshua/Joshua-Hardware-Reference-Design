@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "2b1b888a-68e4-4ffe-8a4e-91a169220622")
+		(uuid "b9830bdc-ceb8-41dd-b66e-96da5cdc76ce")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_TACT"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "f7632331-a140-4294-a2e2-ba8b90d5f18b")
+		(uuid "d4467a92-5523-432c-8b09-49c5e2872611")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d074b99d-0784-4247-8613-ffea40a0e257")
+		(uuid "95b92b68-6d6d-4a06-9904-58e7fae303ca")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "681c3148-94a0-4fc7-8f13-51b98d66db3f")
+		(uuid "d40be959-379f-45fd-a3c5-cca7f9c3c268")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "73980d59-4803-47fc-a6c3-2c40533637b8")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/CONN_TACT.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/CONN_TACT.step"
 		(offset
 			(xyz 0 0 0)
 		)

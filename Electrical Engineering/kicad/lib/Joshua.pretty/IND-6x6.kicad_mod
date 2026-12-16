@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "78229f9a-4a73-4286-af4e-e4fbbb1a4f96")
+		(uuid "78d313f7-1502-4923-8662-bb01eab795b4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "IND-6x6"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "4c053782-6852-4219-9e42-50a5761323b3")
+		(uuid "5eaa2ede-ee0b-413e-9114-f2b4109e0c00")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "dc7e55ae-ab5d-4896-96d5-709ce99af39a")
+		(uuid "e364acd3-876b-4350-9d69-d1f7a4deddcc")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "497da242-66fe-4afd-b157-513a0488ed98")
+		(uuid "a317792d-91bc-43d3-9ac4-f6deb712ec98")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -84,7 +84,7 @@
 		(uuid "d0a3f51f-8ff6-4c05-9cca-e7344acbb728")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/IND-6x6.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/IND-6x6.step"
 		(offset
 			(xyz 0 0 0)
 		)

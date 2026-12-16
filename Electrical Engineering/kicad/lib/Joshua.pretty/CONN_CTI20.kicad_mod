@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "8b33feb4-f709-4719-bbc6-615f12099ae3")
+		(uuid "d9874f6c-8ce2-40c0-94d3-48bd432d821e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_CTI20"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "3bc5ff6c-8d9a-4f2a-9491-25286e279412")
+		(uuid "38ff92d4-df21-423d-b60c-ae0b32972c11")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "96059da9-01e4-419a-80fd-7d46577a6111")
+		(uuid "150444f3-0084-45fe-849f-b9b41fbd6167")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5759723d-631c-4b0b-ac62-0284660839f8")
+		(uuid "a281595a-fe4a-4f24-b375-e81051b5cbc3")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -210,7 +210,7 @@
 		(uuid "5b00b282-ba8a-4df5-9631-6e0171024296")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/CONN_CTI20.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/CONN_CTI20.step"
 		(offset
 			(xyz 0 0 0)
 		)

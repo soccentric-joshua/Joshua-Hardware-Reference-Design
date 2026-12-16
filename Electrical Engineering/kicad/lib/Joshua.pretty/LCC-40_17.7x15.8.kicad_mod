@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "a19c2a7a-def6-446b-865d-161ea5fab91a")
+		(uuid "99e3ad7d-289f-4f90-b5cb-364af67b7b3c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "LCC-40_17.7x15.8"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "0a2e84eb-027f-4f7e-88cc-14b83fed1542")
+		(uuid "5be14bf8-116c-489b-89c2-9a24bfdc4b72")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7e5cd609-f689-4277-8830-d42ef79ef486")
+		(uuid "ba548d7d-5a58-4705-b978-17b4a5dd87d7")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "6c9d5dfc-9fa7-4103-b1ea-40bf44ea5a62")
+		(uuid "3e28ef6f-d743-4c0a-b497-e78db8fdb643")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -350,7 +350,7 @@
 		(uuid "a1197808-66cb-4baa-a3cb-1b151f464b4a")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/LCC-40_17.7x15.8.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/LCC-40_17.7x15.8.step"
 		(offset
 			(xyz 0 0 0)
 		)

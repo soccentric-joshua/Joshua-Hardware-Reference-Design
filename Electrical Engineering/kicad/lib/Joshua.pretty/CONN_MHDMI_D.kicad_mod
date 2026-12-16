@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "5b8593aa-3808-4b28-854a-7bea2d088ec9")
+		(uuid "53416ec0-f461-4111-b97d-15eede95236a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_MHDMI_D"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "cae2c7d3-63ba-49c8-9810-a89a5169ec17")
+		(uuid "ff8acac2-bb98-486f-9a31-d4169b0bed80")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "43b02fbc-f497-4d00-af14-3b3d27137c4f")
+		(uuid "d8156eec-573a-483d-88e6-939749a9962c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "761ab22e-ba7c-4bda-ab95-5c15165d9ec2")
+		(uuid "2ae98f57-25b2-4722-bc71-2330c5237532")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -203,7 +203,7 @@
 		(uuid "0caead5a-9b36-4a2f-8629-d61e0d978aab")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/CONN_MHDMI_D.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/CONN_MHDMI_D.step"
 		(offset
 			(xyz 0 0 0)
 		)

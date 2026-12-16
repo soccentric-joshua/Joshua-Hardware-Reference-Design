@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "fc2fda56-4c57-4bd1-a4c5-aff489819a5b")
+		(uuid "af3d2a48-4bb7-4105-9f37-0ba9c1e3bea2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "TestPoint_Pad_D1.0mm"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "695d152f-3609-431e-87e6-bf194bf6c6e8")
+		(uuid "b729f020-a2c2-4282-96ed-38ba83210d6d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4212ff8c-b2bd-4dae-ae7d-eb2939168321")
+		(uuid "847c1185-94b4-4599-9e2d-104c9d678ba2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "05667225-aec6-4770-b9e6-cd209363c84d")
+		(uuid "fa2bd486-7df7-419c-aa03-f1e1e6daf6cb")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -76,7 +76,7 @@
 		(uuid "e6053b3f-b86b-4651-8eac-1458bbddf568")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/TestPoint_Pad_D1.0mm.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/TestPoint_Pad_D1.0mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

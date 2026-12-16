@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "cc76cde2-5523-48eb-8571-5d552446b889")
+		(uuid "7afe9efc-1d3d-4719-87bd-6adf0a992b54")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_EXP20"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "a5ea94ad-991c-4f72-b211-1fb8c4d41b76")
+		(uuid "8730aea0-d2bb-4cbb-9671-cb4cbf9025c7")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "42e41e6d-75d6-400f-8cef-a147be076e9c")
+		(uuid "2c86a98f-0f71-4f25-be47-e6d36d365e54")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d313abf2-0269-42f3-a396-c7cefe45b945")
+		(uuid "3971b6a3-3c39-4669-8a03-f6fbfe1714b2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -210,7 +210,7 @@
 		(uuid "299c73ec-e2a3-4e5b-a3f8-8dce58671a5c")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/CONN_EXP20.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/CONN_EXP20.step"
 		(offset
 			(xyz 0 0 0)
 		)

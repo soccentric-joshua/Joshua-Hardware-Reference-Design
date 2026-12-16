@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "3f05cd53-786d-45c8-8b5f-3f8c405f2371")
+		(uuid "0115d7df-a38a-486a-a4df-8759af340321")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "CONN_ETH2_10"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "5de9c4dd-64dc-4fb0-aad4-3a7da15e726f")
+		(uuid "c826275a-304d-4ce5-9729-db6ba5b61323")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2e21c070-d965-426b-aefa-d126e4923b7b")
+		(uuid "f3b43062-4afe-4da1-b971-6d74a84c6c85")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1fe29b45-619d-40cc-916c-b5ba80e7ef7b")
+		(uuid "09884931-3d34-49d1-b662-b452730a7e20")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -140,7 +140,7 @@
 		(uuid "dc045c4d-6097-4aac-ab47-46c69f2827b9")
 	)
 	(embedded_fonts no)
-	(model "/work/build/kicad/lib/Joshua.3dshapes/CONN_ETH2_10.step"
+	(model "/repo/platforms/joshua/build/.work/kicad/lib/Joshua.3dshapes/CONN_ETH2_10.step"
 		(offset
 			(xyz 0 0 0)
 		)
